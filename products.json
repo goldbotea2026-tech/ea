@@ -590,7 +590,7 @@
       "image": "tf-session-levels",
       "tag": "Chart tool",
       "platform": "MetaTrader 5",
-      "price": 20,
+      "price": 35,
       "name": "TF & Session Levels",
       "shortDescription": "Premium panel that draws the High and Low of M1 to Monthly candles and the Asia, Tokyo, London and New York session ranges. Visual only, no trading.",
       "overview": [
